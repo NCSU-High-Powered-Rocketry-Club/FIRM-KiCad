@@ -13427,22 +13427,10 @@
 		(uuid "2a507907-4db6-48d0-928d-5d1689aba3b3")
 	)
 	(junction
-		(at 50.8 275.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2bbc7e86-32f6-4d09-aa1d-0cc01a09e3c9")
-	)
-	(junction
 		(at 113.03 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c2c4a7d-00ed-4ee1-aba4-24543659ec45")
-	)
-	(junction
-		(at 73.66 285.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e78e3e9-6734-46bc-82d4-6074715be1a4")
 	)
 	(junction
 		(at 347.98 251.46)
@@ -14195,12 +14183,6 @@
 		(uuid "f14b5f30-806a-4d60-9423-aa23c76fe45c")
 	)
 	(junction
-		(at 62.23 275.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f3c627f7-ccac-4a7a-89d9-bc1bdbbf5a52")
-	)
-	(junction
 		(at 351.79 269.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14211,12 +14193,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5197eb1-ddb5-4706-90fd-97894067c6e1")
-	)
-	(junction
-		(at 62.23 285.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa0df47c-c208-4919-929a-2a62cf74161c")
 	)
 	(junction
 		(at 111.76 285.75)
@@ -14691,16 +14667,6 @@
 			(type default)
 		)
 		(uuid "020821dd-5b91-4032-9c6d-6e7bee88adbd")
-	)
-	(wire
-		(pts
-			(xy 50.8 284.48) (xy 50.8 285.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0241cb88-9201-4361-8b6d-6f60c76c1ec2")
 	)
 	(wire
 		(pts
@@ -15674,16 +15640,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 275.59) (xy 62.23 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ab571f1-86c3-4f6c-9c28-17c0ee42cb4b")
-	)
-	(wire
-		(pts
 			(xy 54.61 52.07) (xy 54.61 53.34)
 		)
 		(stroke
@@ -16084,7 +16040,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 275.59) (xy 50.8 275.59)
+			(xy 45.72 275.59) (xy 73.66 275.59)
 		)
 		(stroke
 			(width 0)
@@ -16371,16 +16327,6 @@
 			(type default)
 		)
 		(uuid "46d56049-e656-45c8-b094-9a0545d34fd9")
-	)
-	(wire
-		(pts
-			(xy 50.8 285.75) (xy 62.23 285.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46dfb4fc-79f9-45bd-baad-c0b6f923800f")
 	)
 	(wire
 		(pts
@@ -16844,16 +16790,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 285.75) (xy 73.66 285.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a6314b1-cc7e-4643-a198-96cca35b2939")
-	)
-	(wire
-		(pts
 			(xy 367.03 153.67) (xy 367.03 152.4)
 		)
 		(stroke
@@ -17301,16 +17237,6 @@
 			(type default)
 		)
 		(uuid "6cfc511a-78b9-41bd-973b-da2c093f9b3d")
-	)
-	(wire
-		(pts
-			(xy 50.8 275.59) (xy 50.8 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d1d2c75-52ff-4bdd-882a-7345b5cd61a8")
 	)
 	(wire
 		(pts
@@ -18524,16 +18450,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 275.59) (xy 62.23 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a6aa46-4eb4-407c-be1c-41b9cada746b")
-	)
-	(wire
-		(pts
 			(xy 354.33 223.52) (xy 361.95 223.52)
 		)
 		(stroke
@@ -18651,16 +18567,6 @@
 			(type default)
 		)
 		(uuid "aea05ce5-ef49-42bf-813a-3af8889f5989")
-	)
-	(wire
-		(pts
-			(xy 62.23 275.59) (xy 73.66 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aeccfa33-be07-4b62-bc37-092019658aee")
 	)
 	(wire
 		(pts
@@ -19701,16 +19607,6 @@
 			(type default)
 		)
 		(uuid "def90b86-ee5c-453e-9ac3-f9910f23b418")
-	)
-	(wire
-		(pts
-			(xy 62.23 284.48) (xy 62.23 285.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfa5dfe4-1502-4101-af81-ff5a62376e6c")
 	)
 	(wire
 		(pts
@@ -22832,110 +22728,6 @@
 			(project "FIRM_v2.0"
 				(path "/d3f8a00a-ef65-439d-87f3-373a106a7ddb"
 					(reference "C60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 50.8 280.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "14b646bc-5c39-4579-b14f-b4a0943f1b9d")
-		(property "Reference" "C35"
-			(at 54.61 279.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 54.61 281.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 51.7652 284.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 50.8 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 50.8 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C1590"
-			(at 50.8 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" "1276-1043-1-ND"
-			(at 50.8 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a99a153-9413-4528-a91c-220517cfb838")
-		)
-		(pin "2"
-			(uuid "ddb4e64a-f3a8-428f-83bb-30210a225138")
-		)
-		(instances
-			(project "FIRM_v2.0"
-				(path "/d3f8a00a-ef65-439d-87f3-373a106a7ddb"
-					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -29194,110 +28986,6 @@
 			(project "FIRM_v2.0"
 				(path "/d3f8a00a-ef65-439d-87f3-373a106a7ddb"
 					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 62.23 280.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "597227ba-0760-49ea-8151-21c159ef812f")
-		(property "Reference" "C36"
-			(at 66.04 279.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 66.04 281.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 63.1952 284.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 62.23 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 62.23 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "C1590"
-			(at 62.23 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" "1276-1043-1-ND"
-			(at 62.23 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6a0d8dc-e5b4-4419-aa5d-af4089eca391")
-		)
-		(pin "2"
-			(uuid "a5549e63-5011-4415-aa73-1c3ace9fe8a7")
-		)
-		(instances
-			(project "FIRM_v2.0"
-				(path "/d3f8a00a-ef65-439d-87f3-373a106a7ddb"
-					(reference "C36")
 					(unit 1)
 				)
 			)
