@@ -180,6 +180,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -191,6 +192,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,6 +204,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -489,6 +492,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -556,7 +560,7 @@
       "Net-(U6-PC11)": "rgb(250, 0, 0)",
       "Net-(U6-PC12)": "rgb(255, 0, 0)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Power",
@@ -834,7 +838,7 @@
         "uuid": "d3f8a00a-ef65-439d-87f3-373a106a7ddb"
       }
     ],
-    "used_designators": "U1-3,U6,U10-18,#PWR1-20,#PWR25,#PWR42,#PWR45,#PWR48,#PWR50-51,#PWR61-72,#PWR74-114,D1,D6-13,C1-5,C7-14,C26,C28,C31-74,R1-15,R19,R22-40,#FLG6-9,RN1-2,H4-6,J1,J3,Q1-2,TP5-12,Y2-3,PS1,L1",
+    "used_designators": "#FLG6-9,#PWR1-20,#PWR25,#PWR42,#PWR45,#PWR48,#PWR50-51,#PWR61-72,#PWR74-114,C1-5,C7-14,C26,C28,C31-74,D1,D6-13,H4-6,J1,J3,L1,PS1,Q1-2,R1-15,R19,R22-40,RN1-2,TP5-12,U1-3,U6,U10-18,Y2-3",
     "variants": []
   },
   "sheets": [
